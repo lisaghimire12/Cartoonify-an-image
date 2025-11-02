@@ -1,0 +1,30 @@
+# Ignore virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.h5
+*.ckpt
+*.log
+.DS_Store
+models/__pycache__/
+
+# Ignore model weights and temp data
+models/
+__pycache__/
+*.pb
+*.h5
+*.pkl
+*.ckpt
+*.tfrecord
+
+# Ignore local files
+*.log
+*.tmp
+*.jpg
+*.png
+*.mp4
+*.zip
+*.rar
+.DS_Store
